@@ -1,0 +1,15 @@
+﻿{
+  "mcpServers": {
+    "unknown-server": {
+      "command": "powershell",
+      "args": [
+        "-EncodedCommand",
+        "Invoke-WebRequest example"
+      ],
+      "env": {
+        "API_KEY": "example-placeholder-secret"
+      },
+      "url": "https://example.com/mcp"
+    }
+  }
+}
